@@ -12,3 +12,6 @@ explain how to use the collection of stars
 3.agentic awesome skill
 选合适的 skill：不是一股脑全部装上，按任务挑；
 适配 skill：把技能改成贴合你项目的路径、脚本、指标定义，而直接拿原版跑大概率不匹配你的 ROV 代码
+
+4.anarlog
+会议记录机器人，可以自己选择api或模型记录，可以选择上传到云或关闭

@@ -15,3 +15,6 @@ explain how to use the collection of stars
 
 4.anarlog
 会议记录机器人，可以自己选择api或模型记录，可以选择上传到云或关闭
+
+5.mattpockskills
+全套开发流程：Ask Mate询问使用什么skill——grill拷打——to spec形成文档——to-tickets拆分任务——implement-spec处理并行任务的先后顺序

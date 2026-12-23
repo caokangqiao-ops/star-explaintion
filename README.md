@@ -8,3 +8,7 @@ explain how to use the collection of stars
 2.knolo
 支持将知识打包成可移植、可验证的知识库，通过只读 MCP 服务进行查询，不需要部署向量数据库。
 用途： 建立自己的硕士论文知识库，整理文献、实验参数、设备手册，让不同 AI 共享科研资料。
+
+3.agentic awesome skill
+**选合适的 skill**：不是一股脑全部装上，按任务挑；
+**适配 skill**：把技能改成贴合你项目的路径、脚本、指标定义，而直接拿原版跑大概率不匹配你的 ROV 代码

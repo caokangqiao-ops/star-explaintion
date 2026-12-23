@@ -21,3 +21,4 @@ explain how to use the collection of stars
 
 6.supervision
 视觉的一个包，看看和yolo训练的时候是否能够调用
+提示词： 使用context7 mcpserver（skill能够查询最新的文档）查询supervision的代码文档。然后使用supervison编写代码，对视频cattle.mp4(后面自己改)中的管道进学校管道追踪。编写完成代码后，创新conda虚拟环境，命名为supervisionText，安装依赖包，运行代码

@@ -22,3 +22,11 @@ explain how to use the collection of stars
 6.supervision
 视觉的一个包，看看和yolo训练的时候是否能够调用
 提示词： 使用context7 mcpserver（skill能够查询最新的文档）查询supervision的代码文档。然后使用supervison编写代码，对视频cattle.mp4(后面自己改)中的管道进学校管道追踪。编写完成代码后，创新conda虚拟环境，命名为supervisionText，安装依赖包，运行代码
+
+7.mcap：存放带时间戳的数据的容器
+实验流程
+一.真机 / 仿真跑沿管检测，开启录制，保存 IMU、推进器命令、电流、视觉、EKF 残差；
+二.拿到 mcap，用 Foxglove 快速看同步和异常时刻；
+三. 回放 bag 给控制算法复现同一个故障；
+四. 用 Python 批量提取时序数据，画残差曲线、统计检出率、做消融对比；
+五. 清洗后作为数据集，给强化学习或诊断模型训练

@@ -18,3 +18,6 @@ explain how to use the collection of stars
 
 5.mattpockskills
 全套开发流程：Ask Mate询问使用什么skill——grill拷打——to spec形成文档——to-tickets拆分任务——implement-spec处理并行任务的先后顺序
+
+6.supervision
+视觉的一个包，看看和yolo训练的时候是否能够调用
